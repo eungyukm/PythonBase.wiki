@@ -9,3 +9,5 @@
 07. decimal
 08. 튜플
 09. 책소개
+10. 리스트
+11. List Comprehensions
