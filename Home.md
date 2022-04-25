@@ -11,4 +11,5 @@
 09. 책소개
 10. 리스트
 11. List Comprehensions
-12. Set Method    
+12. Dictionary
+13. defaulted dictionary
