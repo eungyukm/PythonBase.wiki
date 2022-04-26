@@ -14,3 +14,4 @@
 12. Dictionary
 13. defaulted dictionary
 14. example
+15. 함수
