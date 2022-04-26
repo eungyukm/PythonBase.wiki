@@ -17,3 +17,4 @@
 15. 함수
 16. 패키지
 17. 조건문
+18. zip, map, filter, lambda
